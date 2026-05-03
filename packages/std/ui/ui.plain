@@ -1,0 +1,11 @@
+component Card(title, body):
+    box:
+        title title
+        text body
+
+component Hero(titleText, bodyText, buttonText):
+    section Hero:
+        title titleText
+        text bodyText
+        button buttonText:
+            show buttonText

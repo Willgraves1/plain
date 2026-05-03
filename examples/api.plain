@@ -1,0 +1,13 @@
+api NotesAPI:
+    route GET /:
+        return "Notes API"
+
+    route GET /notes:
+        return database.notes.all
+
+    route POST /notes:
+        note = database.notes.create:
+            title: request.title
+            body: request.body
+
+        return note

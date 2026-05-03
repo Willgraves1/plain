@@ -1,0 +1,18 @@
+{
+  "name": "plain-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/compiler",
+    "packages/runtime-web",
+    "packages/runtime-node"
+  ],
+  "scripts": {
+    "plain": "node packages/compiler/src/cli/plain.js",
+    "build:web": "node packages/compiler/src/cli/plain.js build examples/website.plain --target web",
+    "build:api": "node packages/compiler/src/cli/plain.js build examples/api.plain --target node",
+    "tokens": "node packages/compiler/src/cli/plain.js tokens examples/website.plain",
+    "ast": "node packages/compiler/src/cli/plain.js ast examples/website.plain"
+  }
+}

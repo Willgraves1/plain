@@ -1,0 +1,13 @@
+fullstack MyProduct:
+    database:
+        table users:
+            name text
+            email email
+
+    api:
+        route GET /users:
+            return database.users.all
+
+    website:
+        page Home:
+            title "My Product"

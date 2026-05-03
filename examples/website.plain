@@ -1,0 +1,12 @@
+website Portfolio:
+    page Home:
+        section Hero:
+            title "Build anything normal"
+            text "Plain is one language for websites, apps, APIs, and tools."
+
+            button "Get started":
+                go to Docs
+
+    page Docs:
+        title "Docs"
+        text "This is the documentation page."

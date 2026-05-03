@@ -1,0 +1,4 @@
+desktop MyDesktopApp:
+    window Main:
+        title "My Desktop App"
+        text "Desktop target planned."

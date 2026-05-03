@@ -1,0 +1,4 @@
+name = "plain-platform"
+version = "0.1.0"
+entry = "examples/website.plain"
+target = "web"

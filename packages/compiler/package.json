@@ -1,0 +1,16 @@
+{
+  "name": "@plain/compiler",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "plain": "./src/cli/plain.js"
+  },
+  "scripts": {
+    "build:web": "node src/cli/plain.js build ../../examples/website.plain --target web",
+    "build:api": "node src/cli/plain.js build ../../examples/api.plain --target node",
+    "debug:tokens": "node src/cli/plain.js tokens ../../examples/website.plain",
+    "debug:ast": "node src/cli/plain.js ast ../../examples/website.plain"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

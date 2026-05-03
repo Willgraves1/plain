@@ -1,0 +1,6 @@
+api MyAPI:
+    route GET /:
+        return "Hello"
+
+    route GET /health:
+        return "ok"

@@ -1,0 +1,11 @@
+website MyWebsite:
+    page Home:
+        title "My Website"
+        text "This website was built with Plain."
+
+        button "About":
+            go to About
+
+    page About:
+        title "About"
+        text "Tell people what this is."

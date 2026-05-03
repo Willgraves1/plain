@@ -1,0 +1,38 @@
+fullstack StudentTools:
+    database:
+        table tasks:
+            title text required
+            dueDate date
+            done boolean default false
+
+    api:
+        route GET /tasks:
+            return database.tasks.all
+
+        route POST /tasks:
+            validate request:
+                title required text
+
+            task = database.tasks.create:
+                title: request.title
+                dueDate: request.dueDate
+
+            return task
+
+    website:
+        page Home:
+            title "Student Tools"
+
+            form NewTask:
+                input title
+                input dueDate date
+
+                button "Add task":
+                    submit NewTask
+
+            on submit NewTask:
+                api.post "/tasks":
+                    title: title.value
+                    dueDate: dueDate.value
+
+                show "Task added"

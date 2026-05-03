@@ -1,0 +1,4 @@
+# Testing syntax draft
+
+test "adds numbers":
+    assert 1 + 1 equals 2

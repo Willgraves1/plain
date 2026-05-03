@@ -1,0 +1,5 @@
+# AI standard library draft
+
+# ai.ask model prompt
+# ai.embed text
+# ai.classify text labels

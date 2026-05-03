@@ -1,0 +1,18 @@
+app HabitPet:
+    screen Home:
+        title "Habit Pet"
+        text "Keep your little digital menace alive by doing real tasks."
+
+        button "Add Habit":
+            go to AddHabit
+
+    screen AddHabit:
+        input name
+        input frequency
+
+        button "Save":
+            database.habits.create:
+                name: name.value
+                frequency: frequency.value
+
+            go to Home

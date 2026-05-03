@@ -1,0 +1,11 @@
+program BackupPhotos:
+    ask source "Where are the photos?"
+    ask destination "Where should backups go?"
+
+    files = folder.list(source)
+
+    for file in files:
+        if file.extension is ".jpg":
+            file.copy to destination
+
+    print "Backup complete"

@@ -1,0 +1,8 @@
+app MyApp:
+    screen Home:
+        title "My App"
+        button "Settings":
+            go to Settings
+
+    screen Settings:
+        title "Settings"
